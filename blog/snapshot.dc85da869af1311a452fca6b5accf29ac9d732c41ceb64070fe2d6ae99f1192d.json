@@ -2,7 +2,7 @@
   "title": "Robotail 博客访问看板",
   "surface": "dashboard",
   "buildStatus": "complete",
-  "generatedAt": "2026-12-03T00:57:45.272Z",
+  "generatedAt": "2026-12-04T01:02:13.452Z",
   "status": "observed",
   "host": "auto-blog-system-omega.vercel.app",
   "timezone": "UTC",
@@ -24,7 +24,7 @@
     "summary_all": {
       "rows": [
         {
-          "screenPageViews": 32,
+          "screenPageViews": 54,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -32,17 +32,13 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "daily_all": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "screenPageViews": 0
-        },
         {
           "date": "2026-11-05",
           "screenPageViews": 0
@@ -157,14 +153,18 @@
         },
         {
           "date": "2026-12-03",
+          "screenPageViews": 22
+        },
+        {
+          "date": "2026-12-04",
           "screenPageViews": 0
         }
       ],
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
@@ -172,22 +172,78 @@
       "rows": [
         {
           "pagePath": "/",
-          "screenPageViews": 22
+          "screenPageViews": 24
         },
         {
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum",
-          "screenPageViews": 2
+          "screenPageViews": 3
         },
         {
           "pagePath": "/blog",
-          "screenPageViews": 1
+          "screenPageViews": 4
         },
         {
           "pagePath": "/blog/2026-10-30-app-context",
+          "screenPageViews": 2
+        },
+        {
+          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping",
+          "screenPageViews": 2
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-brand-guide",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-accessory-matching",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-cat-sitter-handover",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-second-cat-home",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-cat-refuge-choice",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-clock-change-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-scratching-design",
           "screenPageViews": 1
         },
         {
           "pagePath": "/blog/2026-11-06-cat-resource-access",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-f20-backup-power",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-play-with-an-ending",
           "screenPageViews": 1
         },
         {
@@ -203,7 +259,7 @@
           "screenPageViews": 1
         },
         {
-          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping",
+          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover",
           "screenPageViews": 1
         },
         {
@@ -214,8 +270,8 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
@@ -223,7 +279,7 @@
       "rows": [
         {
           "sessionDefaultChannelGroup": "Direct / unknown",
-          "screenPageViews": 20
+          "screenPageViews": 42
         },
         {
           "sessionDefaultChannelGroup": "robotailpets.com",
@@ -233,15 +289,15 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "summary_30d": {
       "rows": [
         {
-          "screenPageViews": 32,
+          "screenPageViews": 54,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -249,17 +305,13 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "daily_30d": {
       "rows": [
-        {
-          "date": "2026-11-04",
-          "screenPageViews": 0
-        },
         {
           "date": "2026-11-05",
           "screenPageViews": 0
@@ -374,14 +426,18 @@
         },
         {
           "date": "2026-12-03",
+          "screenPageViews": 22
+        },
+        {
+          "date": "2026-12-04",
           "screenPageViews": 0
         }
       ],
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
@@ -389,22 +445,78 @@
       "rows": [
         {
           "pagePath": "/",
-          "screenPageViews": 22
+          "screenPageViews": 24
         },
         {
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum",
-          "screenPageViews": 2
+          "screenPageViews": 3
         },
         {
           "pagePath": "/blog",
-          "screenPageViews": 1
+          "screenPageViews": 4
         },
         {
           "pagePath": "/blog/2026-10-30-app-context",
+          "screenPageViews": 2
+        },
+        {
+          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping",
+          "screenPageViews": 2
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-brand-guide",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-accessory-matching",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-cat-sitter-handover",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-second-cat-home",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-cat-refuge-choice",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-clock-change-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-scratching-design",
           "screenPageViews": 1
         },
         {
           "pagePath": "/blog/2026-11-06-cat-resource-access",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-f20-backup-power",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-play-with-an-ending",
           "screenPageViews": 1
         },
         {
@@ -420,7 +532,7 @@
           "screenPageViews": 1
         },
         {
-          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping",
+          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover",
           "screenPageViews": 1
         },
         {
@@ -431,8 +543,8 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
@@ -440,7 +552,7 @@
       "rows": [
         {
           "sessionDefaultChannelGroup": "Direct / unknown",
-          "screenPageViews": 20
+          "screenPageViews": 42
         },
         {
           "sessionDefaultChannelGroup": "robotailpets.com",
@@ -450,15 +562,15 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-04 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-05 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 4,
+          "screenPageViews": 26,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -466,17 +578,13 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-27 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-28 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "daily_7d": {
       "rows": [
-        {
-          "date": "2026-11-27",
-          "screenPageViews": 0
-        },
         {
           "date": "2026-11-28",
           "screenPageViews": 0
@@ -499,14 +607,18 @@
         },
         {
           "date": "2026-12-03",
+          "screenPageViews": 22
+        },
+        {
+          "date": "2026-12-04",
           "screenPageViews": 0
         }
       ],
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-27 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-28 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
@@ -514,6 +626,70 @@
       "rows": [
         {
           "pagePath": "/blog",
+          "screenPageViews": 4
+        },
+        {
+          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping",
+          "screenPageViews": 2
+        },
+        {
+          "pagePath": "/",
+          "screenPageViews": 2
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-brand-guide",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-accessory-matching",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-cat-sitter-handover",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-second-cat-home",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-cat-refuge-choice",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-app-context",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-clock-change-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-scratching-design",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-f20-backup-power",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-play-with-an-ending",
           "screenPageViews": 1
         },
         {
@@ -521,7 +697,11 @@
           "screenPageViews": 1
         },
         {
-          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping",
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover",
           "screenPageViews": 1
         },
         {
@@ -532,8 +712,8 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-27 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-28 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
@@ -541,21 +721,21 @@
       "rows": [
         {
           "sessionDefaultChannelGroup": "Direct / unknown",
-          "screenPageViews": 4
+          "screenPageViews": 26
         }
       ],
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-11-27 — 2026-12-03T00:57:45.272Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-11-28 — 2026-12-04T01:02:13.452Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 3,
+          "screenPageViews": 22,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -563,30 +743,94 @@
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-12-02 — 2026-12-02T23:59:59.999Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-12-03 — 2026-12-03T23:59:59.999Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "daily_yesterday": {
       "rows": [
         {
-          "date": "2026-12-02",
-          "screenPageViews": 3
+          "date": "2026-12-03",
+          "screenPageViews": 22
         }
       ],
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-12-02 — 2026-12-02T23:59:59.999Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-12-03 — 2026-12-03T23:59:59.999Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
     "pages_yesterday": {
       "rows": [
         {
+          "pagePath": "/",
+          "screenPageViews": 2
+        },
+        {
           "pagePath": "/blog",
+          "screenPageViews": 3
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-brand-guide",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-accessory-matching",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-cat-sitter-handover",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-19-second-cat-home",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-cat-refuge-choice",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-app-context",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-clock-change-routine",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-10-30-scratching-design",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-f20-backup-power",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-06-play-with-an-ending",
+          "screenPageViews": 1
+        },
+        {
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum",
           "screenPageViews": 1
         },
         {
@@ -594,15 +838,15 @@
           "screenPageViews": 1
         },
         {
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility",
+          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover",
           "screenPageViews": 1
         }
       ],
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-12-02 — 2026-12-02T23:59:59.999Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-12-03 — 2026-12-03T23:59:59.999Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     },
@@ -610,14 +854,14 @@
       "rows": [
         {
           "sessionDefaultChannelGroup": "Direct / unknown",
-          "screenPageViews": 3
+          "screenPageViews": 22
         }
       ],
       "source": {
         "name": "Vercel Web Analytics · cookieless page views",
         "url": "https://vercel.com/robotail/auto-blog-system/analytics",
-        "description": "Vercel official API; UTC period 2026-12-02 — 2026-12-02T23:59:59.999Z",
-        "executedAt": "2026-12-03T00:57:45.272Z"
+        "description": "Vercel official API; UTC period 2026-12-03 — 2026-12-03T23:59:59.999Z",
+        "executedAt": "2026-12-04T01:02:13.452Z"
       },
       "status": "observed"
     }
