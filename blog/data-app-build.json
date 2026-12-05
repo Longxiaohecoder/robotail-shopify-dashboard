@@ -3,14 +3,14 @@
   "kind": "separate-data-v1",
   "html": {
     "path": "index.html",
-    "sha256": "ebb78bdff54768e31196643ab573bc3d7cb052540e53977fe64c9c4c700e5b3d",
+    "sha256": "e7087a236576bd0a690c17dcb828aa8e4a3713519248c5639bee82c2cf4730ce",
     "bytes": 2392297
   },
   "snapshot": {
-    "path": "snapshot.dc85da869af1311a452fca6b5accf29ac9d732c41ceb64070fe2d6ae99f1192d.json",
-    "sha256": "dc85da869af1311a452fca6b5accf29ac9d732c41ceb64070fe2d6ae99f1192d",
-    "bytes": 23994
+    "path": "snapshot.0e26143272b6aad6761a70e8e3eb59c8fa2bf3603d523e0c979e7f5b4d325f18.json",
+    "sha256": "0e26143272b6aad6761a70e8e3eb59c8fa2bf3603d523e0c979e7f5b4d325f18",
+    "bytes": 23054
   },
   "runtimeSha256": "916b94ce943116be361cec379e4d341661a4f1f18fee2be142cab27bacd2fa02",
-  "sourceSnapshotSha256": "dc85da869af1311a452fca6b5accf29ac9d732c41ceb64070fe2d6ae99f1192d"
+  "sourceSnapshotSha256": "0e26143272b6aad6761a70e8e3eb59c8fa2bf3603d523e0c979e7f5b4d325f18"
 }
