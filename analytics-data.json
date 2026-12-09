@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "realData": true,
-  "generatedAt": "2026-12-08T01:02:49.063Z",
+  "generatedAt": "2026-12-09T01:04:14.000Z",
   "shopInfo": {
     "name": "Robotail",
     "domain": "robotailpets.com",
@@ -9,33 +9,32 @@
     "timezone": "America/Chicago"
   },
   "period": {
-    "start": "2026-11-08T01:02:31.201Z",
-    "end": "2026-12-08T01:02:31.201Z",
+    "start": "2026-11-09T01:03:56.680Z",
+    "end": "2026-12-09T01:03:56.680Z",
     "timezone": "America/Chicago",
     "label": "最近30天滚动窗口"
   },
   "comparison": {
-    "start": "2026-10-09T01:02:31.201Z",
-    "end": "2026-11-08T01:02:31.201Z",
+    "start": "2026-10-10T01:03:56.680Z",
+    "end": "2026-11-09T01:03:56.680Z",
     "complete": false,
     "reason": "未授予 read_all_orders，前30天基线可能受60天历史权限边界影响，暂不显示环比",
     "summary": null
   },
   "analytics": {
     "summary": {
-      "totalOrders": 92,
-      "validOrders": 92,
+      "totalOrders": 90,
+      "validOrders": 90,
       "cancelledOrders": 0,
-      "orderAmount": 6896.51,
-      "averageOrderValue": 74.96,
-      "paidOrders": 92,
-      "fulfilledOrders": 78,
-      "unfulfilledOrders": 14,
-      "fulfillmentRate": 84.78
+      "orderAmount": 6827.65,
+      "averageOrderValue": 75.86,
+      "paidOrders": 90,
+      "fulfilledOrders": 83,
+      "unfulfilledOrders": 7,
+      "fulfillmentRate": 92.22
     },
     "trends": {
       "dates": [
-        "2026-11-07",
         "2026-11-08",
         "2026-11-09",
         "2026-11-10",
@@ -65,11 +64,11 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
       ],
       "orders": [
         0,
-        4,
         2,
         0,
         4,
@@ -98,11 +97,11 @@
         1,
         4,
         2,
-        6
+        6,
+        2
       ],
       "amount": [
         0,
-        234.54,
         122.35,
         0,
         235.92,
@@ -131,14 +130,15 @@
         59,
         113.77,
         633.26,
-        188.19
+        188.19,
+        165.68
       ]
     },
     "topProducts": [
       {
         "name": "EZSKUUP Non-Stick Cassava Cat Litter (9lb) - Robotail Compatible",
-        "quantity": 28,
-        "amount": 1040.12
+        "quantity": 26,
+        "amount": 966.14
       },
       {
         "name": "UBPet C20 Litter Box Anti-Slip Stabilizing Base Mat",
@@ -147,23 +147,23 @@
       },
       {
         "name": "60-Pack Cat Litter Bags for Robotail C32/C42 Automatic Litter Boxes",
-        "quantity": 14,
-        "amount": 287.3
+        "quantity": 13,
+        "amount": 269.05
       },
       {
         "name": "Robotail Litter Box Deodorizer Blocks",
-        "quantity": 11,
-        "amount": 294.69
-      },
-      {
-        "name": "Original Replacement Food Tray for Robotail F20 Automatic Wet Food Feeder",
-        "quantity": 8,
-        "amount": 240.54
+        "quantity": 10,
+        "amount": 264.7
       },
       {
         "name": "Clear Litter Box Cleaning Board for Robotail C42",
         "quantity": 7,
         "amount": 177.49
+      },
+      {
+        "name": "Robotail F20 Automatic Wet Food Feeder with Cooling",
+        "quantity": 6,
+        "amount": 927.55
       },
       {
         "name": "Small-Hole Litter Sifter for Robotail C42 Self-Cleaning Litter Box",
@@ -176,9 +176,9 @@
         "amount": 1320.86
       },
       {
-        "name": "Robotail F20 Automatic Wet Food Feeder with Cooling",
+        "name": "Original Replacement Food Tray for Robotail F20 Automatic Wet Food Feeder",
         "quantity": 5,
-        "amount": 764.6
+        "amount": 149.95
       },
       {
         "name": "Robotail C42 Self-Cleaning Litter Box for Large & Multiple Cats, 106L",
@@ -189,6 +189,46 @@
   },
   "periodAnalytics": {
     "today": {
+      "startDate": "2026-12-08",
+      "endDate": "2026-12-08",
+      "analytics": {
+        "summary": {
+          "totalOrders": 2,
+          "validOrders": 2,
+          "cancelledOrders": 0,
+          "orderAmount": 165.68,
+          "averageOrderValue": 82.84,
+          "paidOrders": 2,
+          "fulfilledOrders": 1,
+          "unfulfilledOrders": 1,
+          "fulfillmentRate": 50
+        },
+        "trends": {
+          "dates": [
+            "2026-12-08"
+          ],
+          "orders": [
+            2
+          ],
+          "amount": [
+            165.68
+          ]
+        },
+        "topProducts": [
+          {
+            "name": "Robotail F20 Automatic Wet Food Feeder with Cooling",
+            "quantity": 1,
+            "amount": 162.95
+          },
+          {
+            "name": "60-Pack Cat Litter Bags for Robotail C32/C42 Automatic Litter Boxes",
+            "quantity": 1,
+            "amount": 21.73
+          }
+        ]
+      }
+    },
+    "yesterday": {
       "startDate": "2026-12-07",
       "endDate": "2026-12-07",
       "analytics": {
@@ -199,9 +239,9 @@
           "orderAmount": 188.19,
           "averageOrderValue": 31.37,
           "paidOrders": 6,
-          "fulfilledOrders": 0,
-          "unfulfilledOrders": 6,
-          "fulfillmentRate": 0
+          "fulfilledOrders": 4,
+          "unfulfilledOrders": 2,
+          "fulfillmentRate": 66.67
         },
         "trends": {
           "dates": [
@@ -238,110 +278,60 @@
         ]
       }
     },
-    "yesterday": {
-      "startDate": "2026-12-06",
-      "endDate": "2026-12-06",
-      "analytics": {
-        "summary": {
-          "totalOrders": 2,
-          "validOrders": 2,
-          "cancelledOrders": 0,
-          "orderAmount": 633.26,
-          "averageOrderValue": 316.63,
-          "paidOrders": 2,
-          "fulfilledOrders": 0,
-          "unfulfilledOrders": 2,
-          "fulfillmentRate": 0
-        },
-        "trends": {
-          "dates": [
-            "2026-12-06"
-          ],
-          "orders": [
-            2
-          ],
-          "amount": [
-            633.26
-          ]
-        },
-        "topProducts": [
-          {
-            "name": "Robotail F20 Automatic Wet Food Feeder (Refurbished)",
-            "quantity": 1,
-            "amount": 99.99
-          },
-          {
-            "name": "EZSKUUP Non-Stick Cassava Cat Litter (9lb) - Robotail Compatible",
-            "quantity": 1,
-            "amount": 43.3
-          },
-          {
-            "name": "Robotail C42 Self-Cleaning Litter Box for Large & Multiple Cats, 106L",
-            "quantity": 1,
-            "amount": 433.1
-          },
-          {
-            "name": "Clear Litter Box Cleaning Board for Robotail C42",
-            "quantity": 1,
-            "amount": 25.49
-          },
-          {
-            "name": "60-Pack Cat Litter Bags for Robotail C32/C42 Automatic Litter Boxes",
-            "quantity": 1,
-            "amount": 21.64
-          }
-        ]
-      }
-    },
     "week": {
-      "startDate": "2026-12-01",
-      "endDate": "2026-12-07",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-08",
       "analytics": {
         "summary": {
-          "totalOrders": 23,
-          "validOrders": 23,
+          "totalOrders": 21,
+          "validOrders": 21,
           "cancelledOrders": 0,
-          "orderAmount": 1514.76,
-          "averageOrderValue": 65.86,
-          "paidOrders": 23,
-          "fulfilledOrders": 9,
-          "unfulfilledOrders": 14,
-          "fulfillmentRate": 39.13
+          "orderAmount": 1304.33,
+          "averageOrderValue": 62.11,
+          "paidOrders": 21,
+          "fulfilledOrders": 14,
+          "unfulfilledOrders": 7,
+          "fulfillmentRate": 66.67
         },
         "trends": {
           "dates": [
-            "2026-12-01",
             "2026-12-02",
             "2026-12-03",
             "2026-12-04",
             "2026-12-05",
             "2026-12-06",
-            "2026-12-07"
+            "2026-12-07",
+            "2026-12-08"
           ],
           "orders": [
-            4,
             4,
             2,
             1,
             4,
             2,
-            6
+            6,
+            2
           ],
           "amount": [
-            376.11,
             41.72,
             102.71,
             59,
             113.77,
             633.26,
-            188.19
+            188.19,
+            165.68
           ]
         },
         "topProducts": [
           {
             "name": "EZSKUUP Non-Stick Cassava Cat Litter (9lb) - Robotail Compatible",
-            "quantity": 8,
-            "amount": 301.15
+            "quantity": 5,
+            "amount": 197.58
+          },
+          {
+            "name": "60-Pack Cat Litter Bags for Robotail C32/C42 Automatic Litter Boxes",
+            "quantity": 3,
+            "amount": 65.1
           },
           {
             "name": "Clear Litter Box Cleaning Board for Robotail C42",
@@ -359,9 +349,9 @@
             "amount": 179.98
           },
           {
-            "name": "60-Pack Cat Litter Bags for Robotail C32/C42 Automatic Litter Boxes",
-            "quantity": 2,
-            "amount": 43.37
+            "name": "Robotail F20 Automatic Wet Food Feeder with Cooling",
+            "quantity": 1,
+            "amount": 162.95
           },
           {
             "name": "Small-Hole Litter Sifter for Robotail C42 Self-Cleaning Litter Box",
@@ -382,33 +372,27 @@
             "name": "Refurbished UBPet F10 Smart Pet Feeder",
             "quantity": 1,
             "amount": 59
-          },
-          {
-            "name": "Robotail Litter Box Deodorizer Blocks",
-            "quantity": 1,
-            "amount": 19.99
           }
         ]
       }
     },
     "month": {
-      "startDate": "2026-11-07",
-      "endDate": "2026-12-07",
+      "startDate": "2026-11-08",
+      "endDate": "2026-12-08",
       "analytics": {
         "summary": {
-          "totalOrders": 92,
-          "validOrders": 92,
+          "totalOrders": 90,
+          "validOrders": 90,
           "cancelledOrders": 0,
-          "orderAmount": 6896.51,
-          "averageOrderValue": 74.96,
-          "paidOrders": 92,
-          "fulfilledOrders": 78,
-          "unfulfilledOrders": 14,
-          "fulfillmentRate": 84.78
+          "orderAmount": 6827.65,
+          "averageOrderValue": 75.86,
+          "paidOrders": 90,
+          "fulfilledOrders": 83,
+          "unfulfilledOrders": 7,
+          "fulfillmentRate": 92.22
         },
         "trends": {
           "dates": [
-            "2026-11-07",
             "2026-11-08",
             "2026-11-09",
             "2026-11-10",
@@ -438,11 +422,11 @@
             "2026-12-04",
             "2026-12-05",
             "2026-12-06",
-            "2026-12-07"
+            "2026-12-07",
+            "2026-12-08"
           ],
           "orders": [
             0,
-            4,
             2,
             0,
             4,
@@ -471,11 +455,11 @@
             1,
             4,
             2,
-            6
+            6,
+            2
           ],
           "amount": [
             0,
-            234.54,
             122.35,
             0,
             235.92,
@@ -504,14 +488,15 @@
             59,
             113.77,
             633.26,
-            188.19
+            188.19,
+            165.68
           ]
         },
         "topProducts": [
           {
             "name": "EZSKUUP Non-Stick Cassava Cat Litter (9lb) - Robotail Compatible",
-            "quantity": 28,
-            "amount": 1040.12
+            "quantity": 26,
+            "amount": 966.14
           },
           {
             "name": "UBPet C20 Litter Box Anti-Slip Stabilizing Base Mat",
@@ -520,23 +505,23 @@
           },
           {
             "name": "60-Pack Cat Litter Bags for Robotail C32/C42 Automatic Litter Boxes",
-            "quantity": 14,
-            "amount": 287.3
+            "quantity": 13,
+            "amount": 269.05
           },
           {
             "name": "Robotail Litter Box Deodorizer Blocks",
-            "quantity": 11,
-            "amount": 294.69
-          },
-          {
-            "name": "Original Replacement Food Tray for Robotail F20 Automatic Wet Food Feeder",
-            "quantity": 8,
-            "amount": 240.54
+            "quantity": 10,
+            "amount": 264.7
           },
           {
             "name": "Clear Litter Box Cleaning Board for Robotail C42",
             "quantity": 7,
             "amount": 177.49
+          },
+          {
+            "name": "Robotail F20 Automatic Wet Food Feeder with Cooling",
+            "quantity": 6,
+            "amount": 927.55
           },
           {
             "name": "Small-Hole Litter Sifter for Robotail C42 Self-Cleaning Litter Box",
@@ -549,9 +534,9 @@
             "amount": 1320.86
           },
           {
-            "name": "Robotail F20 Automatic Wet Food Feeder with Cooling",
+            "name": "Original Replacement Food Tray for Robotail F20 Automatic Wet Food Feeder",
             "quantity": 5,
-            "amount": 764.6
+            "amount": 149.95
           },
           {
             "name": "Robotail C42 Self-Cleaning Litter Box for Large & Multiple Cats, 106L",
@@ -569,30 +554,22 @@
   "traffic": {
     "status": "connected",
     "source": "GA4 Data API · 全渠道",
-    "executedAt": "2026-12-08T01:02:49.063Z",
+    "executedAt": "2026-12-09T01:04:13.999Z",
     "period": {
-      "start": "2026-11-07",
-      "end": "2026-12-06",
+      "start": "2026-11-08",
+      "end": "2026-12-07",
       "timezone": "America/Chicago"
     },
     "summary": {
-      "sessions": 5350,
-      "totalUsers": 4368,
-      "ecommercePurchases": 80,
-      "addToCarts": 238,
-      "checkouts": 134,
-      "purchaseSessionRate": 1.4953271028037385
+      "sessions": 5711,
+      "totalUsers": 4669,
+      "ecommercePurchases": 85,
+      "addToCarts": 240,
+      "checkouts": 139,
+      "purchaseSessionRate": 1.488355804587638
     },
     "rateReason": null,
     "daily": [
-      {
-        "date": "2026-11-07",
-        "sessions": 95,
-        "totalUsers": 74,
-        "ecommercePurchases": 1,
-        "addToCarts": 2,
-        "checkouts": 1
-      },
       {
         "date": "2026-11-08",
         "sessions": 96,
@@ -824,53 +801,61 @@
         "ecommercePurchases": 2,
         "addToCarts": 15,
         "checkouts": 6
+      },
+      {
+        "date": "2026-12-07",
+        "sessions": 421,
+        "totalUsers": 385,
+        "ecommercePurchases": 6,
+        "addToCarts": 4,
+        "checkouts": 6
       }
     ],
     "channels": [
       {
         "channel": "Direct",
-        "sessions": 2022,
-        "totalUsers": 1693,
+        "sessions": 2107,
+        "totalUsers": 1778,
         "ecommercePurchases": 14,
         "addToCarts": 64,
-        "checkouts": 48
+        "checkouts": 50
       },
       {
         "channel": "Paid Search",
-        "sessions": 1178,
-        "totalUsers": 1111,
+        "sessions": 1330,
+        "totalUsers": 1251,
         "ecommercePurchases": 2,
         "addToCarts": 18,
         "checkouts": 2
       },
       {
         "channel": "Organic Search",
-        "sessions": 1026,
-        "totalUsers": 692,
-        "ecommercePurchases": 30,
-        "addToCarts": 88,
-        "checkouts": 45
+        "sessions": 1029,
+        "totalUsers": 693,
+        "ecommercePurchases": 33,
+        "addToCarts": 89,
+        "checkouts": 46
       },
       {
         "channel": "Paid Other",
-        "sessions": 644,
-        "totalUsers": 627,
+        "sessions": 715,
+        "totalUsers": 695,
         "ecommercePurchases": 0,
         "addToCarts": 4,
-        "checkouts": 2
+        "checkouts": 3
       },
       {
         "channel": "AI Assistant",
-        "sessions": 166,
-        "totalUsers": 110,
+        "sessions": 179,
+        "totalUsers": 115,
         "ecommercePurchases": 4,
-        "addToCarts": 13,
-        "checkouts": 15
+        "addToCarts": 14,
+        "checkouts": 16
       },
       {
         "channel": "Unassigned",
-        "sessions": 127,
-        "totalUsers": 103,
+        "sessions": 130,
+        "totalUsers": 106,
         "ecommercePurchases": 16,
         "addToCarts": 11,
         "checkouts": 9
@@ -878,16 +863,16 @@
       {
         "channel": "Organic Shopping",
         "sessions": 88,
-        "totalUsers": 49,
+        "totalUsers": 50,
         "ecommercePurchases": 5,
         "addToCarts": 8,
         "checkouts": 3
       },
       {
         "channel": "Referral",
-        "sessions": 43,
-        "totalUsers": 27,
-        "ecommercePurchases": 6,
+        "sessions": 44,
+        "totalUsers": 28,
+        "ecommercePurchases": 8,
         "addToCarts": 27,
         "checkouts": 7
       },
@@ -902,7 +887,7 @@
       {
         "channel": "Email",
         "sessions": 9,
-        "totalUsers": 8,
+        "totalUsers": 9,
         "ecommercePurchases": 2,
         "addToCarts": 4,
         "checkouts": 0
@@ -916,27 +901,27 @@
         "checkouts": 0
       },
       {
-        "channel": "Organic Video",
-        "sessions": 5,
-        "totalUsers": 4,
-        "ecommercePurchases": 1,
-        "addToCarts": 0,
-        "checkouts": 3
-      },
-      {
         "channel": "Cross-network",
         "sessions": 4,
         "totalUsers": 4,
         "ecommercePurchases": 0,
         "addToCarts": 0,
         "checkouts": 0
+      },
+      {
+        "channel": "Organic Video",
+        "sessions": 4,
+        "totalUsers": 3,
+        "ecommercePurchases": 1,
+        "addToCarts": 0,
+        "checkouts": 3
       }
     ],
-    "firstReturnedDate": "2026-11-07",
+    "firstReturnedDate": "2026-11-08",
     "reconciliation": {
-      "totalSessions": 5350,
-      "dailySessions": 5348,
-      "channelSessions": 5334
+      "totalSessions": 5711,
+      "dailySessions": 5674,
+      "channelSessions": 5661
     },
     "metadata": {
       "currencyCode": "USD",
@@ -947,7 +932,7 @@
   "provenance": {
     "shopify": {
       "source": "Shopify Admin REST API 2026-07",
-      "executedAt": "2026-12-08T01:02:49.063Z",
+      "executedAt": "2026-12-09T01:04:14.000Z",
       "pagesFetched": 3,
       "paginationComplete": true,
       "fetchedOrders": 169,
