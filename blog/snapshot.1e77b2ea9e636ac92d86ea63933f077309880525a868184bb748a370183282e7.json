@@ -1,0 +1,635 @@
+{
+  "generatedAt": "2026-12-17T02:29:56.974Z",
+  "timezone": "UTC",
+  "provider": "vercel",
+  "queries": {
+    "summary_all": {
+      "rows": [
+        {
+          "screenPageViews": 54,
+          "totalUsers": null,
+          "averageEngagementPerSession": null
+        }
+      ],
+      "status": "observed"
+    },
+    "daily_all": {
+      "rows": [
+        {
+          "screenPageViews": 4,
+          "date": "2026-11-18"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-19"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-20"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-21"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-22"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-23"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-24"
+        },
+        {
+          "screenPageViews": 4,
+          "date": "2026-11-25"
+        },
+        {
+          "screenPageViews": 5,
+          "date": "2026-11-26"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-27"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-28"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-29"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-11-30"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-01"
+        },
+        {
+          "screenPageViews": 3,
+          "date": "2026-12-02"
+        },
+        {
+          "screenPageViews": 22,
+          "date": "2026-12-03"
+        },
+        {
+          "screenPageViews": 3,
+          "date": "2026-12-04"
+        },
+        {
+          "screenPageViews": 2,
+          "date": "2026-12-05"
+        },
+        {
+          "screenPageViews": 5,
+          "date": "2026-12-06"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-07"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-08"
+        },
+        {
+          "screenPageViews": 2,
+          "date": "2026-12-09"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-10"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-11"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-12"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-13"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-14"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-15"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-16"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-17"
+        }
+      ],
+      "status": "observed"
+    },
+    "pages_all": {
+      "rows": [
+        {
+          "screenPageViews": 15,
+          "pagePath": "/"
+        },
+        {
+          "screenPageViews": 5,
+          "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 3,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-10-30-app-context"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-10-30-scratching-design"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-13-when-guests-come-over"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-10-robotail-brand-guide"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-19-accessory-matching"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-19-cat-sitter-handover"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-19-second-cat-home"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-23-cat-refuge-choice"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-30-clock-change-routine"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-06-cat-resource-access"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-06-f20-backup-power"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-06-play-with-an-ending"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-a-box-your-cat-can-leave"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-20-cat-bed-location"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
+        }
+      ],
+      "status": "observed"
+    },
+    "channels_all": {
+      "rows": [
+        {
+          "screenPageViews": 48,
+          "sessionDefaultChannelGroup": "Direct / unknown"
+        },
+        {
+          "screenPageViews": 6,
+          "sessionDefaultChannelGroup": "robotailpets.com"
+        }
+      ],
+      "status": "observed"
+    },
+    "summary_30d": {
+      "rows": [
+        {
+          "screenPageViews": 54,
+          "totalUsers": null,
+          "averageEngagementPerSession": null
+        }
+      ],
+      "status": "observed"
+    },
+    "daily_30d": {
+      "rows": [
+        {
+          "screenPageViews": 4,
+          "date": "2026-11-18"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-19"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-20"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-21"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-22"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-23"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-24"
+        },
+        {
+          "screenPageViews": 4,
+          "date": "2026-11-25"
+        },
+        {
+          "screenPageViews": 5,
+          "date": "2026-11-26"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-27"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-28"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-11-29"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-11-30"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-01"
+        },
+        {
+          "screenPageViews": 3,
+          "date": "2026-12-02"
+        },
+        {
+          "screenPageViews": 22,
+          "date": "2026-12-03"
+        },
+        {
+          "screenPageViews": 3,
+          "date": "2026-12-04"
+        },
+        {
+          "screenPageViews": 2,
+          "date": "2026-12-05"
+        },
+        {
+          "screenPageViews": 5,
+          "date": "2026-12-06"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-07"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-08"
+        },
+        {
+          "screenPageViews": 2,
+          "date": "2026-12-09"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-10"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-11"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-12"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-13"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-14"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-15"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-16"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-17"
+        }
+      ],
+      "status": "observed"
+    },
+    "pages_30d": {
+      "rows": [
+        {
+          "screenPageViews": 15,
+          "pagePath": "/"
+        },
+        {
+          "screenPageViews": 5,
+          "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 3,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-10-30-app-context"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-10-30-scratching-design"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-13-when-guests-come-over"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-10-robotail-brand-guide"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-19-accessory-matching"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-19-cat-sitter-handover"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-19-second-cat-home"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-23-cat-refuge-choice"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-30-clock-change-routine"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-06-cat-resource-access"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-06-f20-backup-power"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-06-play-with-an-ending"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-a-box-your-cat-can-leave"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-20-cat-bed-location"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
+        }
+      ],
+      "status": "observed"
+    },
+    "channels_30d": {
+      "rows": [
+        {
+          "screenPageViews": 48,
+          "sessionDefaultChannelGroup": "Direct / unknown"
+        },
+        {
+          "screenPageViews": 6,
+          "sessionDefaultChannelGroup": "robotailpets.com"
+        }
+      ],
+      "status": "observed"
+    },
+    "summary_7d": {
+      "rows": [
+        {
+          "screenPageViews": 2,
+          "totalUsers": null,
+          "averageEngagementPerSession": null
+        }
+      ],
+      "status": "observed"
+    },
+    "daily_7d": {
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-11"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-12"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-13"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-14"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-15"
+        },
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-16"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-17"
+        }
+      ],
+      "status": "observed"
+    },
+    "pages_7d": {
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        }
+      ],
+      "status": "observed"
+    },
+    "channels_7d": {
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "sessionDefaultChannelGroup": "Direct / unknown"
+        },
+        {
+          "screenPageViews": 1,
+          "sessionDefaultChannelGroup": "robotailpets.com"
+        }
+      ],
+      "status": "observed"
+    },
+    "summary_yesterday": {
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "totalUsers": null,
+          "averageEngagementPerSession": null
+        }
+      ],
+      "status": "observed"
+    },
+    "daily_yesterday": {
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-16"
+        }
+      ],
+      "status": "observed"
+    },
+    "pages_yesterday": {
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        }
+      ],
+      "status": "observed"
+    },
+    "channels_yesterday": {
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "sessionDefaultChannelGroup": "Direct / unknown"
+        }
+      ],
+      "status": "observed"
+    }
+  }
+}
