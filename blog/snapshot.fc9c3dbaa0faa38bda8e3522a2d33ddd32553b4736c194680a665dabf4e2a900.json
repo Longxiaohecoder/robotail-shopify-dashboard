@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T01:00:17.836Z",
+  "generatedAt": "2026-12-20T01:05:49.391Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
     "summary_all": {
       "rows": [
         {
-          "screenPageViews": 50,
+          "screenPageViews": 51,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-11-20"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-11-21"
@@ -132,8 +128,12 @@
           "date": "2026-12-18"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-19"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-20"
         }
       ],
       "status": "observed"
@@ -247,6 +247,10 @@
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         }
       ],
       "status": "observed"
@@ -254,7 +258,7 @@
     "channels_all": {
       "rows": [
         {
-          "screenPageViews": 47,
+          "screenPageViews": 48,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -267,7 +271,7 @@
     "summary_30d": {
       "rows": [
         {
-          "screenPageViews": 50,
+          "screenPageViews": 51,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -276,10 +280,6 @@
     },
     "daily_30d": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-11-20"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-11-21"
@@ -393,8 +393,12 @@
           "date": "2026-12-18"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-19"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-20"
         }
       ],
       "status": "observed"
@@ -508,6 +512,10 @@
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         }
       ],
       "status": "observed"
@@ -515,7 +523,7 @@
     "channels_30d": {
       "rows": [
         {
-          "screenPageViews": 47,
+          "screenPageViews": 48,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -528,7 +536,7 @@
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 1,
+          "screenPageViews": 2,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -537,10 +545,6 @@
     },
     "daily_7d": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-12-13"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-12-14"
@@ -562,8 +566,12 @@
           "date": "2026-12-18"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-19"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-20"
         }
       ],
       "status": "observed"
@@ -573,6 +581,10 @@
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         }
       ],
       "status": "observed"
@@ -580,7 +592,7 @@
     "channels_7d": {
       "rows": [
         {
-          "screenPageViews": 1,
+          "screenPageViews": 2,
           "sessionDefaultChannelGroup": "Direct / unknown"
         }
       ],
@@ -589,7 +601,7 @@
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -597,15 +609,30 @@
       "status": "observed"
     },
     "daily_yesterday": {
-      "rows": [],
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "date": "2026-12-19"
+        }
+      ],
       "status": "observed"
     },
     "pages_yesterday": {
-      "rows": [],
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
+        }
+      ],
       "status": "observed"
     },
     "channels_yesterday": {
-      "rows": [],
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "sessionDefaultChannelGroup": "Direct / unknown"
+        }
+      ],
       "status": "observed"
     }
   }

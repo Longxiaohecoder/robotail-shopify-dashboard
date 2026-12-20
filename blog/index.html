@@ -9,7 +9,7 @@ body{margin:0 auto;padding:24px;max-width:1150px;background:#f5f7f9;color:#16333
 <script>
 const main=document.querySelector('main'), source=document.querySelector('#source');
 function add(parent,tag,text){const el=document.createElement(tag);el.textContent=text;parent.append(el);return el}
-fetch('./snapshot.9861591908802da8970487f7397b73fdcf1c7293a6cb70586d1d05037905aea2.json').then(r=>r.json()).then(data=>{
+fetch('./snapshot.fc9c3dbaa0faa38bda8e3522a2d33ddd32553b4736c194680a665dabf4e2a900.json').then(r=>r.json()).then(data=>{
  source.textContent=(data.provider==='vercel'?'Vercel Web Analytics':'GA4')+' · 统计时区 '+data.timezone+' · 更新于 '+new Date(data.generatedAt).toLocaleString('zh-CN',{timeZone:'Asia/Shanghai'})+' 北京时间';
  function show(period){
  main.replaceChildren();
