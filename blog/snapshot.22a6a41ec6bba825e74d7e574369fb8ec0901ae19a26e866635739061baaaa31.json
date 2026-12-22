@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T01:00:18.555Z",
+  "generatedAt": "2026-12-22T01:00:14.007Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-11-22"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-11-23"
@@ -134,6 +130,10 @@
         {
           "screenPageViews": 0,
           "date": "2026-12-21"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-22"
         }
       ],
       "status": "observed"
@@ -282,10 +282,6 @@
       "rows": [
         {
           "screenPageViews": 0,
-          "date": "2026-11-22"
-        },
-        {
-          "screenPageViews": 0,
           "date": "2026-11-23"
         },
         {
@@ -399,6 +395,10 @@
         {
           "screenPageViews": 0,
           "date": "2026-12-21"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-22"
         }
       ],
       "status": "observed"
@@ -546,10 +546,6 @@
     "daily_7d": {
       "rows": [
         {
-          "screenPageViews": 0,
-          "date": "2026-12-15"
-        },
-        {
           "screenPageViews": 1,
           "date": "2026-12-16"
         },
@@ -572,6 +568,10 @@
         {
           "screenPageViews": 0,
           "date": "2026-12-21"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-22"
         }
       ],
       "status": "observed"
