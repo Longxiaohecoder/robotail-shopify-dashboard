@@ -2,13 +2,13 @@
   "version": 1,
   "kind": "public-aggregates",
   "snapshot": {
-    "path": "snapshot.9dc85abe7d8736493c4cb62786199a38933b77aece50c72dd410a199fc49336c.json",
-    "sha256": "9dc85abe7d8736493c4cb62786199a38933b77aece50c72dd410a199fc49336c",
-    "bytes": 16771
+    "path": "snapshot.75782bf828eb8e94558b5389049ff536c76f32d37ec21b775f2f7ad4db66dbc1.json",
+    "sha256": "75782bf828eb8e94558b5389049ff536c76f32d37ec21b775f2f7ad4db66dbc1",
+    "bytes": 16583
   },
   "html": {
     "path": "index.html",
-    "sha256": "020135d7c46899610bd8d848aac285f4020220ffdb8ea393d027aeed1ef5b234",
+    "sha256": "a34c8af77ab48554d6f4626f4f1733ae2f2c3a307f125589548a56f5793ecb28",
     "bytes": 3404
   }
 }
