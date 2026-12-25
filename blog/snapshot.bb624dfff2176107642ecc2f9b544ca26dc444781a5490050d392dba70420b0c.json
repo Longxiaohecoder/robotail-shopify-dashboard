@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T01:00:16.178Z",
+  "generatedAt": "2026-12-25T01:04:13.552Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
     "summary_all": {
       "rows": [
         {
-          "screenPageViews": 56,
+          "screenPageViews": 53,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 4,
-          "date": "2026-11-25"
-        },
         {
           "screenPageViews": 5,
           "date": "2026-11-26"
@@ -132,8 +128,12 @@
           "date": "2026-12-23"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-24"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-25"
         }
       ],
       "status": "observed"
@@ -149,24 +149,12 @@
           "pagePath": "/blog"
         },
         {
-          "screenPageViews": 3,
-          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-10-30-app-context"
-        },
-        {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-10-30-scratching-design"
         },
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-13-when-guests-come-over"
         },
         {
           "screenPageViews": 2,
@@ -183,6 +171,10 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-12-07-children-cat-house-rules"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
         },
         {
           "screenPageViews": 1,
@@ -222,6 +214,10 @@
         },
         {
           "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-30-app-context"
+        },
+        {
+          "screenPageViews": 1,
           "pagePath": "/blog/2026-10-30-clock-change-routine"
         },
         {
@@ -242,7 +238,15 @@
         },
         {
           "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
+        },
+        {
+          "screenPageViews": 1,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-when-guests-come-over"
         },
         {
           "screenPageViews": 1,
@@ -258,10 +262,6 @@
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
-        },
-        {
-          "screenPageViews": 1,
           "pagePath": "/blog/2026-12-14-christmas-tree-cat-routes"
         }
       ],
@@ -270,7 +270,7 @@
     "channels_all": {
       "rows": [
         {
-          "screenPageViews": 51,
+          "screenPageViews": 48,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -287,7 +287,7 @@
     "summary_30d": {
       "rows": [
         {
-          "screenPageViews": 56,
+          "screenPageViews": 53,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -296,10 +296,6 @@
     },
     "daily_30d": {
       "rows": [
-        {
-          "screenPageViews": 4,
-          "date": "2026-11-25"
-        },
         {
           "screenPageViews": 5,
           "date": "2026-11-26"
@@ -413,8 +409,12 @@
           "date": "2026-12-23"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-24"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-25"
         }
       ],
       "status": "observed"
@@ -430,24 +430,12 @@
           "pagePath": "/blog"
         },
         {
-          "screenPageViews": 3,
-          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-10-30-app-context"
-        },
-        {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-10-30-scratching-design"
         },
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-13-when-guests-come-over"
         },
         {
           "screenPageViews": 2,
@@ -464,6 +452,10 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-12-07-children-cat-house-rules"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
         },
         {
           "screenPageViews": 1,
@@ -503,6 +495,10 @@
         },
         {
           "screenPageViews": 1,
+          "pagePath": "/blog/2026-10-30-app-context"
+        },
+        {
+          "screenPageViews": 1,
           "pagePath": "/blog/2026-10-30-clock-change-routine"
         },
         {
@@ -523,7 +519,15 @@
         },
         {
           "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
+        },
+        {
+          "screenPageViews": 1,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-when-guests-come-over"
         },
         {
           "screenPageViews": 1,
@@ -539,10 +543,6 @@
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
-        },
-        {
-          "screenPageViews": 1,
           "pagePath": "/blog/2026-12-14-christmas-tree-cat-routes"
         }
       ],
@@ -551,7 +551,7 @@
     "channels_30d": {
       "rows": [
         {
-          "screenPageViews": 51,
+          "screenPageViews": 48,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -568,7 +568,7 @@
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 6,
+          "screenPageViews": 7,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -577,10 +577,6 @@
     },
     "daily_7d": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-12-18"
-        },
         {
           "screenPageViews": 1,
           "date": "2026-12-19"
@@ -602,8 +598,12 @@
           "date": "2026-12-23"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-24"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-25"
         }
       ],
       "status": "observed"
@@ -615,16 +615,16 @@
           "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         },
         {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
+        },
+        {
           "screenPageViews": 1,
           "pagePath": "/blog"
         },
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
         },
         {
           "screenPageViews": 1,
@@ -636,7 +636,7 @@
     "channels_7d": {
       "rows": [
         {
-          "screenPageViews": 4,
+          "screenPageViews": 5,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -664,7 +664,7 @@
       "rows": [
         {
           "screenPageViews": 1,
-          "date": "2026-12-23"
+          "date": "2026-12-24"
         }
       ],
       "status": "observed"
@@ -673,7 +673,7 @@
       "rows": [
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-12-14-christmas-tree-cat-routes"
+          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
         }
       ],
       "status": "observed"
