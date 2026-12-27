@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-26T01:02:25.695Z",
+  "generatedAt": "2026-12-27T01:00:15.086Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
     "summary_all": {
       "rows": [
         {
-          "screenPageViews": 54,
+          "screenPageViews": 55,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-11-27"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-11-28"
@@ -132,8 +128,12 @@
           "date": "2026-12-25"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-26"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-27"
         }
       ],
       "status": "observed"
@@ -141,7 +141,7 @@
     "pages_all": {
       "rows": [
         {
-          "screenPageViews": 10,
+          "screenPageViews": 11,
           "pagePath": "/"
         },
         {
@@ -262,7 +262,7 @@
     "channels_all": {
       "rows": [
         {
-          "screenPageViews": 47,
+          "screenPageViews": 48,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -279,7 +279,7 @@
     "summary_30d": {
       "rows": [
         {
-          "screenPageViews": 54,
+          "screenPageViews": 55,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -288,10 +288,6 @@
     },
     "daily_30d": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-11-27"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-11-28"
@@ -405,8 +401,12 @@
           "date": "2026-12-25"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-26"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-27"
         }
       ],
       "status": "observed"
@@ -414,7 +414,7 @@
     "pages_30d": {
       "rows": [
         {
-          "screenPageViews": 10,
+          "screenPageViews": 11,
           "pagePath": "/"
         },
         {
@@ -535,7 +535,7 @@
     "channels_30d": {
       "rows": [
         {
-          "screenPageViews": 47,
+          "screenPageViews": 48,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -552,7 +552,7 @@
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 12,
+          "screenPageViews": 13,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -561,10 +561,6 @@
     },
     "daily_7d": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-12-20"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-12-21"
@@ -586,8 +582,12 @@
           "date": "2026-12-25"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 1,
           "date": "2026-12-26"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-27"
         }
       ],
       "status": "observed"
@@ -595,7 +595,7 @@
     "pages_7d": {
       "rows": [
         {
-          "screenPageViews": 2,
+          "screenPageViews": 3,
           "pagePath": "/"
         },
         {
@@ -628,7 +628,7 @@
     "channels_7d": {
       "rows": [
         {
-          "screenPageViews": 8,
+          "screenPageViews": 9,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -645,7 +645,7 @@
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 6,
+          "screenPageViews": 1,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -655,8 +655,8 @@
     "daily_yesterday": {
       "rows": [
         {
-          "screenPageViews": 6,
-          "date": "2026-12-25"
+          "screenPageViews": 1,
+          "date": "2026-12-26"
         }
       ],
       "status": "observed"
@@ -664,16 +664,8 @@
     "pages_yesterday": {
       "rows": [
         {
-          "screenPageViews": 2,
+          "screenPageViews": 1,
           "pagePath": "/"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
         }
       ],
       "status": "observed"
@@ -681,12 +673,8 @@
     "channels_yesterday": {
       "rows": [
         {
-          "screenPageViews": 4,
+          "screenPageViews": 1,
           "sessionDefaultChannelGroup": "Direct / unknown"
-        },
-        {
-          "screenPageViews": 2,
-          "sessionDefaultChannelGroup": "google.com"
         }
       ],
       "status": "observed"
