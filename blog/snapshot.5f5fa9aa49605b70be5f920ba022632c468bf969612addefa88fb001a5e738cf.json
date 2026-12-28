@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:00:15.086Z",
+  "generatedAt": "2026-12-28T01:00:15.728Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-11-28"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-11-29"
@@ -134,6 +130,10 @@
         {
           "screenPageViews": 0,
           "date": "2026-12-27"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-28"
         }
       ],
       "status": "observed"
@@ -290,10 +290,6 @@
       "rows": [
         {
           "screenPageViews": 0,
-          "date": "2026-11-28"
-        },
-        {
-          "screenPageViews": 0,
           "date": "2026-11-29"
         },
         {
@@ -407,6 +403,10 @@
         {
           "screenPageViews": 0,
           "date": "2026-12-27"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-28"
         }
       ],
       "status": "observed"
@@ -562,10 +562,6 @@
     "daily_7d": {
       "rows": [
         {
-          "screenPageViews": 0,
-          "date": "2026-12-21"
-        },
-        {
           "screenPageViews": 4,
           "date": "2026-12-22"
         },
@@ -588,6 +584,10 @@
         {
           "screenPageViews": 0,
           "date": "2026-12-27"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-28"
         }
       ],
       "status": "observed"
@@ -645,7 +645,7 @@
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 1,
+          "screenPageViews": 0,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -653,30 +653,15 @@
       "status": "observed"
     },
     "daily_yesterday": {
-      "rows": [
-        {
-          "screenPageViews": 1,
-          "date": "2026-12-26"
-        }
-      ],
+      "rows": [],
       "status": "observed"
     },
     "pages_yesterday": {
-      "rows": [
-        {
-          "screenPageViews": 1,
-          "pagePath": "/"
-        }
-      ],
+      "rows": [],
       "status": "observed"
     },
     "channels_yesterday": {
-      "rows": [
-        {
-          "screenPageViews": 1,
-          "sessionDefaultChannelGroup": "Direct / unknown"
-        }
-      ],
+      "rows": [],
       "status": "observed"
     }
   }
