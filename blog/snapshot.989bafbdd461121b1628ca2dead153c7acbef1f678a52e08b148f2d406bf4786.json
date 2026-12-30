@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-29T01:00:11.976Z",
+  "generatedAt": "2026-12-30T01:00:15.519Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
     "summary_all": {
       "rows": [
         {
-          "screenPageViews": 55,
+          "screenPageViews": 56,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 1,
-          "date": "2026-11-30"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-12-01"
@@ -132,8 +128,12 @@
           "date": "2026-12-28"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 2,
           "date": "2026-12-29"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-30"
         }
       ],
       "status": "observed"
@@ -141,7 +141,7 @@
     "pages_all": {
       "rows": [
         {
-          "screenPageViews": 11,
+          "screenPageViews": 12,
           "pagePath": "/"
         },
         {
@@ -155,6 +155,10 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
         },
         {
           "screenPageViews": 2,
@@ -234,15 +238,7 @@
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-13-a-box-your-cat-can-leave"
-        },
-        {
-          "screenPageViews": 1,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
         },
         {
           "screenPageViews": 1,
@@ -266,7 +262,7 @@
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
-          "screenPageViews": 4,
+          "screenPageViews": 5,
           "sessionDefaultChannelGroup": "robotailpets.com"
         },
         {
@@ -279,7 +275,7 @@
     "summary_30d": {
       "rows": [
         {
-          "screenPageViews": 55,
+          "screenPageViews": 56,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -288,10 +284,6 @@
     },
     "daily_30d": {
       "rows": [
-        {
-          "screenPageViews": 1,
-          "date": "2026-11-30"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-12-01"
@@ -405,8 +397,12 @@
           "date": "2026-12-28"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 2,
           "date": "2026-12-29"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-30"
         }
       ],
       "status": "observed"
@@ -414,7 +410,7 @@
     "pages_30d": {
       "rows": [
         {
-          "screenPageViews": 11,
+          "screenPageViews": 12,
           "pagePath": "/"
         },
         {
@@ -428,6 +424,10 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
         },
         {
           "screenPageViews": 2,
@@ -507,15 +507,7 @@
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-13-a-box-your-cat-can-leave"
-        },
-        {
-          "screenPageViews": 1,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
         },
         {
           "screenPageViews": 1,
@@ -539,7 +531,7 @@
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
-          "screenPageViews": 4,
+          "screenPageViews": 5,
           "sessionDefaultChannelGroup": "robotailpets.com"
         },
         {
@@ -552,7 +544,7 @@
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 9,
+          "screenPageViews": 10,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -561,10 +553,6 @@
     },
     "daily_7d": {
       "rows": [
-        {
-          "screenPageViews": 1,
-          "date": "2026-12-23"
-        },
         {
           "screenPageViews": 1,
           "date": "2026-12-24"
@@ -586,8 +574,12 @@
           "date": "2026-12-28"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 2,
           "date": "2026-12-29"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-30"
         }
       ],
       "status": "observed"
@@ -595,12 +587,16 @@
     "pages_7d": {
       "rows": [
         {
-          "screenPageViews": 3,
+          "screenPageViews": 4,
           "pagePath": "/"
         },
         {
           "screenPageViews": 2,
           "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
         },
         {
           "screenPageViews": 2,
@@ -609,10 +605,6 @@
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-12-07-f20-feeder-placement"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-12-14-christmas-tree-cat-routes"
         }
       ],
       "status": "observed"
@@ -626,6 +618,10 @@
         {
           "screenPageViews": 2,
           "sessionDefaultChannelGroup": "google.com"
+        },
+        {
+          "screenPageViews": 1,
+          "sessionDefaultChannelGroup": "robotailpets.com"
         }
       ],
       "status": "observed"
@@ -633,7 +629,7 @@
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 0,
+          "screenPageViews": 2,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -641,15 +637,38 @@
       "status": "observed"
     },
     "daily_yesterday": {
-      "rows": [],
+      "rows": [
+        {
+          "screenPageViews": 2,
+          "date": "2026-12-29"
+        }
+      ],
       "status": "observed"
     },
     "pages_yesterday": {
-      "rows": [],
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "pagePath": "/"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
+        }
+      ],
       "status": "observed"
     },
     "channels_yesterday": {
-      "rows": [],
+      "rows": [
+        {
+          "screenPageViews": 1,
+          "sessionDefaultChannelGroup": "Direct / unknown"
+        },
+        {
+          "screenPageViews": 1,
+          "sessionDefaultChannelGroup": "robotailpets.com"
+        }
+      ],
       "status": "observed"
     }
   }
