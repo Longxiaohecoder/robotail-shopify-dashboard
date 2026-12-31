@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-30T01:00:15.519Z",
+  "generatedAt": "2026-12-31T01:00:12.376Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
     "summary_all": {
       "rows": [
         {
-          "screenPageViews": 56,
+          "screenPageViews": 61,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-12-01"
-        },
         {
           "screenPageViews": 3,
           "date": "2026-12-02"
@@ -132,8 +128,12 @@
           "date": "2026-12-29"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 5,
           "date": "2026-12-30"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-31"
         }
       ],
       "status": "observed"
@@ -145,8 +145,16 @@
           "pagePath": "/"
         },
         {
-          "screenPageViews": 8,
+          "screenPageViews": 10,
           "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 3,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        },
+        {
+          "screenPageViews": 4,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         },
         {
           "screenPageViews": 2,
@@ -171,14 +179,6 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         },
         {
           "screenPageViews": 2,
@@ -258,11 +258,11 @@
     "channels_all": {
       "rows": [
         {
-          "screenPageViews": 48,
+          "screenPageViews": 52,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
-          "screenPageViews": 5,
+          "screenPageViews": 6,
           "sessionDefaultChannelGroup": "robotailpets.com"
         },
         {
@@ -275,7 +275,7 @@
     "summary_30d": {
       "rows": [
         {
-          "screenPageViews": 56,
+          "screenPageViews": 61,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -284,10 +284,6 @@
     },
     "daily_30d": {
       "rows": [
-        {
-          "screenPageViews": 0,
-          "date": "2026-12-01"
-        },
         {
           "screenPageViews": 3,
           "date": "2026-12-02"
@@ -401,8 +397,12 @@
           "date": "2026-12-29"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 5,
           "date": "2026-12-30"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-31"
         }
       ],
       "status": "observed"
@@ -414,8 +414,16 @@
           "pagePath": "/"
         },
         {
-          "screenPageViews": 8,
+          "screenPageViews": 10,
           "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 3,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        },
+        {
+          "screenPageViews": 4,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         },
         {
           "screenPageViews": 2,
@@ -440,14 +448,6 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         },
         {
           "screenPageViews": 2,
@@ -527,11 +527,11 @@
     "channels_30d": {
       "rows": [
         {
-          "screenPageViews": 48,
+          "screenPageViews": 52,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
-          "screenPageViews": 5,
+          "screenPageViews": 6,
           "sessionDefaultChannelGroup": "robotailpets.com"
         },
         {
@@ -544,7 +544,7 @@
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 10,
+          "screenPageViews": 14,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -553,10 +553,6 @@
     },
     "daily_7d": {
       "rows": [
-        {
-          "screenPageViews": 1,
-          "date": "2026-12-24"
-        },
         {
           "screenPageViews": 6,
           "date": "2026-12-25"
@@ -578,8 +574,12 @@
           "date": "2026-12-29"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 5,
           "date": "2026-12-30"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2026-12-31"
         }
       ],
       "status": "observed"
@@ -591,7 +591,7 @@
           "pagePath": "/"
         },
         {
-          "screenPageViews": 2,
+          "screenPageViews": 4,
           "pagePath": "/blog"
         },
         {
@@ -604,7 +604,11 @@
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-12-07-f20-feeder-placement"
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         }
       ],
       "status": "observed"
@@ -612,16 +616,16 @@
     "channels_7d": {
       "rows": [
         {
-          "screenPageViews": 7,
+          "screenPageViews": 10,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
           "screenPageViews": 2,
-          "sessionDefaultChannelGroup": "google.com"
+          "sessionDefaultChannelGroup": "robotailpets.com"
         },
         {
-          "screenPageViews": 1,
-          "sessionDefaultChannelGroup": "robotailpets.com"
+          "screenPageViews": 2,
+          "sessionDefaultChannelGroup": "google.com"
         }
       ],
       "status": "observed"
@@ -629,7 +633,7 @@
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 2,
+          "screenPageViews": 5,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -639,8 +643,8 @@
     "daily_yesterday": {
       "rows": [
         {
-          "screenPageViews": 2,
-          "date": "2026-12-29"
+          "screenPageViews": 5,
+          "date": "2026-12-30"
         }
       ],
       "status": "observed"
@@ -648,12 +652,16 @@
     "pages_yesterday": {
       "rows": [
         {
-          "screenPageViews": 1,
-          "pagePath": "/"
+          "screenPageViews": 2,
+          "pagePath": "/blog"
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
         }
       ],
       "status": "observed"
@@ -661,7 +669,7 @@
     "channels_yesterday": {
       "rows": [
         {
-          "screenPageViews": 1,
+          "screenPageViews": 4,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
