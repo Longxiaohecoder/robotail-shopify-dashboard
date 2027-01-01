@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T01:00:12.376Z",
+  "generatedAt": "2027-01-01T01:02:07.051Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 3,
-          "date": "2026-12-02"
-        },
         {
           "screenPageViews": 22,
           "date": "2026-12-03"
@@ -132,8 +128,12 @@
           "date": "2026-12-30"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 3,
           "date": "2026-12-31"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2027-01-01"
         }
       ],
       "status": "observed"
@@ -147,6 +147,10 @@
         {
           "screenPageViews": 10,
           "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 3,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
         },
         {
           "screenPageViews": 3,
@@ -167,18 +171,6 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
-        },
-        {
-          "screenPageViews": 3,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
         },
         {
           "screenPageViews": 2,
@@ -246,11 +238,23 @@
         },
         {
           "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
+        },
+        {
+          "screenPageViews": 1,
           "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
         },
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-12-14-christmas-tree-cat-routes"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-21-new-year-fireworks-cat-room"
         }
       ],
       "status": "observed"
@@ -258,11 +262,11 @@
     "channels_all": {
       "rows": [
         {
-          "screenPageViews": 52,
+          "screenPageViews": 51,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
-          "screenPageViews": 6,
+          "screenPageViews": 7,
           "sessionDefaultChannelGroup": "robotailpets.com"
         },
         {
@@ -285,10 +289,6 @@
     "daily_30d": {
       "rows": [
         {
-          "screenPageViews": 3,
-          "date": "2026-12-02"
-        },
-        {
           "screenPageViews": 22,
           "date": "2026-12-03"
         },
@@ -401,8 +401,12 @@
           "date": "2026-12-30"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 3,
           "date": "2026-12-31"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2027-01-01"
         }
       ],
       "status": "observed"
@@ -416,6 +420,10 @@
         {
           "screenPageViews": 10,
           "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 3,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
         },
         {
           "screenPageViews": 3,
@@ -436,18 +444,6 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
-        },
-        {
-          "screenPageViews": 3,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
-        },
-        {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
         },
         {
           "screenPageViews": 2,
@@ -515,11 +511,23 @@
         },
         {
           "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
+        },
+        {
+          "screenPageViews": 1,
           "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover"
+        },
+        {
+          "screenPageViews": 2,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
         },
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-12-14-christmas-tree-cat-routes"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-21-new-year-fireworks-cat-room"
         }
       ],
       "status": "observed"
@@ -527,11 +535,11 @@
     "channels_30d": {
       "rows": [
         {
-          "screenPageViews": 52,
+          "screenPageViews": 51,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
-          "screenPageViews": 6,
+          "screenPageViews": 7,
           "sessionDefaultChannelGroup": "robotailpets.com"
         },
         {
@@ -544,7 +552,7 @@
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 14,
+          "screenPageViews": 11,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -553,10 +561,6 @@
     },
     "daily_7d": {
       "rows": [
-        {
-          "screenPageViews": 6,
-          "date": "2026-12-25"
-        },
         {
           "screenPageViews": 1,
           "date": "2026-12-26"
@@ -578,8 +582,12 @@
           "date": "2026-12-30"
         },
         {
-          "screenPageViews": 0,
+          "screenPageViews": 3,
           "date": "2026-12-31"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2027-01-01"
         }
       ],
       "status": "observed"
@@ -587,11 +595,11 @@
     "pages_7d": {
       "rows": [
         {
-          "screenPageViews": 4,
+          "screenPageViews": 2,
           "pagePath": "/"
         },
         {
-          "screenPageViews": 4,
+          "screenPageViews": 3,
           "pagePath": "/blog"
         },
         {
@@ -599,8 +607,8 @@
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-product"
         },
         {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility"
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
         },
         {
           "screenPageViews": 1,
@@ -609,6 +617,10 @@
         {
           "screenPageViews": 2,
           "pagePath": "/blog/2026-12-07-children-cat-house-rules"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-21-new-year-fireworks-cat-room"
         }
       ],
       "status": "observed"
@@ -616,16 +628,12 @@
     "channels_7d": {
       "rows": [
         {
-          "screenPageViews": 10,
+          "screenPageViews": 8,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
-          "screenPageViews": 2,
+          "screenPageViews": 3,
           "sessionDefaultChannelGroup": "robotailpets.com"
-        },
-        {
-          "screenPageViews": 2,
-          "sessionDefaultChannelGroup": "google.com"
         }
       ],
       "status": "observed"
@@ -633,7 +641,7 @@
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 5,
+          "screenPageViews": 3,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -643,8 +651,8 @@
     "daily_yesterday": {
       "rows": [
         {
-          "screenPageViews": 5,
-          "date": "2026-12-30"
+          "screenPageViews": 3,
+          "date": "2026-12-31"
         }
       ],
       "status": "observed"
@@ -652,16 +660,16 @@
     "pages_yesterday": {
       "rows": [
         {
-          "screenPageViews": 2,
+          "screenPageViews": 1,
           "pagePath": "/blog"
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-product"
+          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
         },
         {
-          "screenPageViews": 2,
-          "pagePath": "/blog/2026-12-07-children-cat-house-rules"
+          "screenPageViews": 1,
+          "pagePath": "/blog/2026-12-21-new-year-fireworks-cat-room"
         }
       ],
       "status": "observed"
@@ -669,7 +677,7 @@
     "channels_yesterday": {
       "rows": [
         {
-          "screenPageViews": 4,
+          "screenPageViews": 2,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
