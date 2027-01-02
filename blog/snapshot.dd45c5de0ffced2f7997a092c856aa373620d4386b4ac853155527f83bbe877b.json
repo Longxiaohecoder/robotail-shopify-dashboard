@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T01:02:07.051Z",
+  "generatedAt": "2027-01-02T01:01:51.566Z",
   "timezone": "UTC",
   "provider": "vercel",
   "queries": {
     "summary_all": {
       "rows": [
         {
-          "screenPageViews": 61,
+          "screenPageViews": 39,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -15,10 +15,6 @@
     },
     "daily_all": {
       "rows": [
-        {
-          "screenPageViews": 22,
-          "date": "2026-12-03"
-        },
         {
           "screenPageViews": 3,
           "date": "2026-12-04"
@@ -134,6 +130,10 @@
         {
           "screenPageViews": 0,
           "date": "2027-01-01"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2027-01-02"
         }
       ],
       "status": "observed"
@@ -141,11 +141,11 @@
     "pages_all": {
       "rows": [
         {
-          "screenPageViews": 12,
+          "screenPageViews": 10,
           "pagePath": "/"
         },
         {
-          "screenPageViews": 10,
+          "screenPageViews": 7,
           "pagePath": "/blog"
         },
         {
@@ -162,10 +162,6 @@
         },
         {
           "screenPageViews": 2,
-          "pagePath": "/blog/2026-10-30-scratching-design"
-        },
-        {
-          "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
         },
         {
@@ -178,71 +174,11 @@
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-10-robotail-brand-guide"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-19-accessory-matching"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-19-cat-sitter-handover"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-19-second-cat-home"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-23-cat-refuge-choice"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-30-app-context"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-30-clock-change-routine"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-06-f20-backup-power"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-06-play-with-an-ending"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
+          "pagePath": "/blog/2026-10-30-scratching-design"
         },
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-11-13-when-guests-come-over"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover"
         },
         {
           "screenPageViews": 2,
@@ -262,7 +198,7 @@
     "channels_all": {
       "rows": [
         {
-          "screenPageViews": 51,
+          "screenPageViews": 29,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -279,7 +215,7 @@
     "summary_30d": {
       "rows": [
         {
-          "screenPageViews": 61,
+          "screenPageViews": 39,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -288,10 +224,6 @@
     },
     "daily_30d": {
       "rows": [
-        {
-          "screenPageViews": 22,
-          "date": "2026-12-03"
-        },
         {
           "screenPageViews": 3,
           "date": "2026-12-04"
@@ -407,6 +339,10 @@
         {
           "screenPageViews": 0,
           "date": "2027-01-01"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2027-01-02"
         }
       ],
       "status": "observed"
@@ -414,11 +350,11 @@
     "pages_30d": {
       "rows": [
         {
-          "screenPageViews": 12,
+          "screenPageViews": 10,
           "pagePath": "/"
         },
         {
-          "screenPageViews": 10,
+          "screenPageViews": 7,
           "pagePath": "/blog"
         },
         {
@@ -435,10 +371,6 @@
         },
         {
           "screenPageViews": 2,
-          "pagePath": "/blog/2026-10-30-scratching-design"
-        },
-        {
-          "screenPageViews": 2,
           "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum/from-c42-manual"
         },
         {
@@ -451,71 +383,11 @@
         },
         {
           "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-10-robotail-brand-guide"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-10-robotail-c32-vs-c42"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-10-robotail-f20-feeding-routine"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-19-accessory-matching"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-19-cat-sitter-handover"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-19-second-cat-home"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-23-cat-refuge-choice"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-23-self-cleaning-maintenance"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-23-work-from-home-cat-attention"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-30-app-context"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-10-30-clock-change-routine"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-06-f20-backup-power"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-06-play-with-an-ending"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-13-c42-cleaning-dry-drum"
+          "pagePath": "/blog/2026-10-30-scratching-design"
         },
         {
           "screenPageViews": 1,
           "pagePath": "/blog/2026-11-13-when-guests-come-over"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-20-f20-tray-app-mapping"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-20-shared-cat-feeding-handover"
         },
         {
           "screenPageViews": 2,
@@ -535,7 +407,7 @@
     "channels_30d": {
       "rows": [
         {
-          "screenPageViews": 51,
+          "screenPageViews": 29,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -552,7 +424,7 @@
     "summary_7d": {
       "rows": [
         {
-          "screenPageViews": 11,
+          "screenPageViews": 10,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -561,10 +433,6 @@
     },
     "daily_7d": {
       "rows": [
-        {
-          "screenPageViews": 1,
-          "date": "2026-12-26"
-        },
         {
           "screenPageViews": 0,
           "date": "2026-12-27"
@@ -588,6 +456,10 @@
         {
           "screenPageViews": 0,
           "date": "2027-01-01"
+        },
+        {
+          "screenPageViews": 0,
+          "date": "2027-01-02"
         }
       ],
       "status": "observed"
@@ -595,12 +467,12 @@
     "pages_7d": {
       "rows": [
         {
-          "screenPageViews": 2,
-          "pagePath": "/"
-        },
-        {
           "screenPageViews": 3,
           "pagePath": "/blog"
+        },
+        {
+          "screenPageViews": 1,
+          "pagePath": "/"
         },
         {
           "screenPageViews": 1,
@@ -628,7 +500,7 @@
     "channels_7d": {
       "rows": [
         {
-          "screenPageViews": 8,
+          "screenPageViews": 7,
           "sessionDefaultChannelGroup": "Direct / unknown"
         },
         {
@@ -641,7 +513,7 @@
     "summary_yesterday": {
       "rows": [
         {
-          "screenPageViews": 3,
+          "screenPageViews": 0,
           "totalUsers": null,
           "averageEngagementPerSession": null
         }
@@ -649,42 +521,15 @@
       "status": "observed"
     },
     "daily_yesterday": {
-      "rows": [
-        {
-          "screenPageViews": 3,
-          "date": "2026-12-31"
-        }
-      ],
+      "rows": [],
       "status": "observed"
     },
     "pages_yesterday": {
-      "rows": [
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-11-30-c42-litter-compatibility/from-c42-manual"
-        },
-        {
-          "screenPageViews": 1,
-          "pagePath": "/blog/2026-12-21-new-year-fireworks-cat-room"
-        }
-      ],
+      "rows": [],
       "status": "observed"
     },
     "channels_yesterday": {
-      "rows": [
-        {
-          "screenPageViews": 2,
-          "sessionDefaultChannelGroup": "Direct / unknown"
-        },
-        {
-          "screenPageViews": 1,
-          "sessionDefaultChannelGroup": "robotailpets.com"
-        }
-      ],
+      "rows": [],
       "status": "observed"
     }
   }
